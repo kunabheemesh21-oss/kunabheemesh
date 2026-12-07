@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Menu | Prezzed Juicery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html">prezzed<span>.</span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a class="active" href="menu.html">Our Menu</a>
+    <a href="about.html">Our Story</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="cart-button" data-cart-open>Bag <span class="cart-count">0</span></button>
+</header>
+
+<main>
+  <section class="page-hero">
+    <p class="eyebrow">FRESHLY MADE, JUST FOR YOU</p>
+    <h1>A menu full of<br><em>good things.</em></h1>
+    <p>Find your flavour. Find your feel-good favourite.</p>
+  </section>
+
+  <section class="section menu-section">
+    <div class="menu-toolbar">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="juice">Juices</button>
+        <button class="filter-btn" data-filter="smoothie">Smoothies</button>
+        <button class="filter-btn" data-filter="wellness">Wellness</button>
+      </div>
+      <input type="search" id="menu-search" placeholder="Search the menu..." aria-label="Search menu">
+    </div>
+
+    <div class="product-grid menu-grid" id="menu-products"></div>
+    <p class="menu-disclaimer">All products, descriptions and prices shown are illustrative sample content for this academic project.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div>
+    <a class="logo footer-logo" href="index.html">prezzed<span>.</span></a>
+    <p>A little more goodness in every day.</p>
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p class="footer-bottom">© 2026 Prezzed Juicery — Independent academic redesign concept. Not an official or authorised business website.</p>
+</footer>
+
+<div class="cart-overlay"></div>
+<aside class="cart-drawer" aria-label="Shopping cart">
+  <div class="cart-header">
+    <h2>Your Bag</h2>
+    <button class="cart-close" aria-label="Close cart">×</button>
+  </div>
+  <div class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>Total</span><strong>₹0</strong></div>
+    <button class="btn btn-dark checkout-button">Copy demo order</button>
+    <p class="small-note">Demo only. No real orders or payments are processed.</p>
+  </div>
+</aside>
+
+</body>
+</html>
